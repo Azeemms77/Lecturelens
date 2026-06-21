@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is a mobile operating system?",
+    "answer": "An operating system specially designed for mobile devices like smartphones, tablets, and smartwatches, combining features of computer OS with mobile-specific enhancements."
+  },
+  {
+    "question": "What are the main functions of an operating system?",
+    "answer": "Memory Management, Processor Management/Scheduling, Device Management, File Management, Security, Control over System Performance, and Error Detecting."
+  },
+  {
+    "question": "Which company developed Android OS and when was it released?",
+    "answer": "Google developed Android OS, and it was released on September 23, 2008."
+  },
+  {
+    "question": "What is the base of the Android operating system?",
+    "answer": "Android OS is based on a modified version of the Linux kernel and other open-source software."
+  },
+  {
+    "question": "What does OSS stand for in the context of Android?",
+    "answer": "OSS stands for Open-Source Software, meaning Android's source code can be modified and enhanced by anyone."
+  },
+  {
+    "question": "How are Android versions named, and what is an exception?",
+    "answer": "Android versions are named after sweet desserts in alphabetical order (e.g., Cupcake, Donut), except for Android 1.0, 1.1, and Android 10 (Quince Tart)."
+  },
+  {
+    "question": "What percentage of the global smartphone market does Android hold?",
+    "answer": "Android holds an 88% share of the global smartphone market."
+  },
+  {
+    "question": "What is the unofficial name of the Android logo?",
+    "answer": "The unofficial name of the Android logo is 'Bugdroid', designed by Irina Blok."
+  },
+  {
+    "question": "Which layer of Android architecture handles hardware drivers and low-level services?",
+    "answer": "The Linux Kernel layer handles hardware drivers and low-level services like memory management, process control, and networking."
+  },
+  {
+    "question": "What does the Android Runtime (ART) do?",
+    "answer": "The Android Runtime (ART) executes application code by running compiled bytecode from Java or Kotlin, replacing the older Dalvik Virtual Machine."
+  },
+  {
+    "question": "Which layer of Android provides APIs for app development such as activity and notification management?",
+    "answer": "The Application Framework layer provides APIs like Activity Manager, Window Manager, Content Providers, and Notification Manager for app development."
+  },
+  {
+    "question": "What are some examples of native C/C++ libraries in Android?",
+    "answer": "Examples include OpenGL ES, SQLite, WebKit, FreeType, SGL, and SSL."
+  },
+  {
+    "question": "Who developed iOS and for which devices is it designed?",
+    "answer": "Apple developed iOS for its devices including iPhone, iPad, iPod Touch, Apple TV (tvOS), and Apple Watch (watchOS)."
+  },
+  {
+    "question": "What was iOS originally called, and when was it renamed?",
+    "answer": "iOS was originally called iPhone OS and was renamed to iOS after the release of the iPad."
+  },
+  {
+    "question": "What are the key components of iOS architecture?",
+    "answer": "The key components include Application layer with Cocoa/Cocoa Touch, UIKit, GameKit, MapKit, Media, Core Image, Core Audio, and OpenGL."
+  }
+]

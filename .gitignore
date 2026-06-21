@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Python cache and temporary files
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node modules and build files
+**/node_modules/
+**/dist/
+**/build/
+
+# Local configuration files
+.env
+.env.local
+.env.*.local
+lecturelens-backend/.env
+
+# Databases
+*.db
+*.sqlite3
+lecturelens-backend/database.db
+lecturelens-backend/lecturelens.db
+
+# Uploads and temporary data
+lecturelens-backend/storage/uploads/*
+!lecturelens-backend/storage/uploads/.gitkeep
+
+# IDE and OS files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+.agents/

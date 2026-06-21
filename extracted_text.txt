@@ -1,0 +1,376 @@
+--- Page 1 ---
+Module IV: Types of Mobile OS & Architecture
+U23CS381 - ADD
+Session by
+Dr. S. Sampath Kumar, AP/CSE
+05-12-2023 Types of Mobile OS & Architecture 1
+
+--- Page 2 ---
+05-12-2023
+Agenda
+Introduction
+Functions of OS
+Popular Mobile OS
+Android OS
+Android OS: Architecture
+iOS
+iOS: Architecture
+Types of Mobile OS & Architecture
+
+--- Page 3 ---
+05-12-2023
+Module IV: Mobile Application Development with MIT AI
+Types of Mobile OS (Android and IOS) – Architecture - Phases of
+Mobile Application Development - MIT App Inventor
+Components – Viewer - Properties - Publishing an app
+Types of Mobile OS & Architecture
+
+--- Page 4 ---
+05-12-2023
+Course Outcomes:
+CO. Outcome K Level
+CO1 (Apply) Understand and apply HTML and CSS concepts K3
+CO2 (Apply) Understand and apply JavaScript concepts for dynamic web page design K3
+CO3 (Apply) Understand and apply shell commands and GIT workflow K2
+CO4 (Apply) Design and develop mobile applications K3
+CO5 (Apply) Design and develop mobile applications K3
+Types of Mobile OS & Architecture
+
+--- Page 5 ---
+05-12-2023
+Introduction:
+➢An operating system (OS) is a program that interfaces the
+system hardware and the user. It handles all the interactions between the software and the hardware.
+➢A mobile operating system allows users to run different
+application software on mobile phones, tablets, etc.
+➢It is an operating system specially designed for mobiles, tablets,
+smartwatches, etc. They are a mixture of computer OS with some additional features for mobiles. They are comparatively light and simple.
+Types of Mobile OS & Architecture
+
+--- Page 6 ---
+05-12-2023
+Functions of OS:
+➢Memory Management
+➢Processor Management/Scheduling
+➢Device Management
+➢File Management
+➢Security
+➢Control over System Performance
+➢Error Detecting
+Types of Mobile OS & Architecture
+
+--- Page 7 ---
+05-12-2023
+Popular Mobile Operating Systems:
+➢Android OS
+➢Blackberry OS (Research In Motion)
+➢Apple iOS
+➢Windows Mobile OS
+➢Symbian OS (Symbian)
+➢Harmony OS
+➢Palm OS (Palm)
+➢WebOS (Palm)
+➢Bada (Samsung Electronics)
+Types of Mobile OS & Architecture
+
+--- Page 8 ---
+05-12-2023
+Android OS:
+➢Android is a mobile operating system released on 23rd Sep 2008
+by Google.
+➢It is based on a modified version of the Linux kernel and is
+designed for touchscreen devices such as smartphones and tablets.
+➢Android is an Open-Source Software (OSS), which means
+anyone can modify its source code and add new features.
+Types of Mobile OS & Architecture
+
+--- Page 9 ---
+05-12-2023
+Android OS: Interesting Facts
+➢All Android versions, except for Android 1.0 and 1.1, are named after sweet
+desserts in alphabetical order, such as Cupcake, Donut, Eclair, Froyo, Gingerbread, Honeycomb, Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow, Nougat, Oreo, Pie and Android 10 (Quince Tart).
+➢Android has over 2 billion active devices and dominates the global
+smartphone market with 88% share, while iOS has only 11% share.
+➢The word 'Android' means a human with a male robot appearance. A
+female robot is called a 'Gynoid'.
+➢The Android logo is unofficially called 'Bugdroid'. Irina Blok, a graphic
+designer at Google, designed it.
+➢NASA uses Android devices in space. In 2010, they sent two Nexus S phones
+running Android Gingerbread to the International Space Station to test their sensors and cameras.
+Types of Mobile OS & Architecture
+
+--- Page 10 ---
+**Android OS: Architecture**
+
+**Applications**
+
+*   Home
+*   Contacts
+*   Phone
+*   Browser
+*   ...
+
+**Application framework**
+
+*   Activity manager
+*   Window manager
+*   Content providers
+*   View system
+*   Package manager
+*   Telephony manager
+*   Resource manager
+*   Location manager
+*   Notification manager
+
+**Libraries**
+
+*   Surface manager
+*   Media framework
+*   SQLite
+*   OpenGL | ES
+*   FreeType
+*   WebKit
+*   SGL
+*   SSL
+*   libc
+
+**Android runtime**
+
+*   Core libraries
+*   Dalvik virtual machine
+
+**Linux kernel**
+
+*   Display driver
+*   Camera driver
+*   Flash memory driver
+*   Binder (IPC) driver
+*   Keypad driver
+*   WiFi driver
+*   Audio drivers
+*   Power management
+
+**Types of Mobile OS & Architecture**
+
+--- Page 11 ---
+05-12-2023
+Android OS: Architecture
+➢Android OS is a mobile operating system based on a modified
+version of the Linux kernel and other open-source software. It is designed primarily for handheld devices such as smartphones and tablets.
+➢The Android architecture consists of several layers, each with its
+own components and functions. The main layers are:
+❖Applications
+❖Application Framework
+❖Android Runtime
+❖Native C/C++ libraries
+❖(Linux) Kernal
+Types of Mobile OS & Architecture
+
+--- Page 12 ---
+05-12-2023
+1. Applications Layer
+➢These user-facing apps provide various features and services,
+such as web browsing, gaming, messaging, etc.
+➢Applications are written in Java, Kotlin, or C/C++ and use the
+Android SDK or NDK to access the platform APIs.
+Types of Mobile OS & Architecture
+
+--- Page 13 ---
+05-12-2023
+2. Application Framework Layer
+➢This is a set of libraries and services that provide common
+application functionality, such as activity management, content providers, views, notifications, etc.
+➢The application framework also exposes the Binder IPC (Inter
+Process Communication) mechanism that allows communication between processes.
+Types of Mobile OS & Architecture
+
+--- Page 14 ---
+05-12-2023
+3. Android Runtime Layer:
+➢This is the environment that executes the application code.
+➢It consists of two components:
+➢Dalvik Virtual Machine (DVM) or the Android Runtime (ART),
+which runs the bytecode compiler for Java or Kotlin source code
+➢Core libraries, which provide Java-compatible classes and
+methods.
+Types of Mobile OS & Architecture
+
+--- Page 15 ---
+05-12-2023
+4. Native C/C++ Libraries Layer:
+➢These libraries provide low-level functionality for the Android
+runtime and the application framework.
+➢They include libraries such as OpenGL ES, SQLite, WebKit, etc.
+Types of Mobile OS & Architecture
+
+--- Page 16 ---
+05-12-2023
+5. (Linux) Kernel:
+➢This is the lowest layer of the Android architecture that manages
+the device hardware and drivers.
+➢It provides services such as memory management, process
+management, security, networking, etc.
+➢The Linux kernel also includes Android-specific enhancements,
+such as wake-locks, binder, ashmem, etc.
+Types of Mobile OS & Architecture
+
+--- Page 17 ---
+05-12-2023
+iOS:
+➢iOS is a mobile operating system developed by Apple for its
+hardware, such as the iPhone, iPad and iPod Touch.
+➢It is the world's second-most widely installed OS, after Android, and
+supports various platforms, such as tvOS, watchOS and iPadOS.
+➢It was first released as iPhone OS in June 2007, coinciding with the
+launch of the first-generation iPhone.
+➢It was renamed iOS following the release of the iPad, starting with iOS
+➢As of September 2023, the latest stable version is iOS 17, which
+introduced new features such as Live Text, Focus mode, FaceTime SharePlay and Spatial Audio.
+➢iOS has more than 2.1 million apps available on the App Store, which
+have collectively been downloaded more than 130 billion times.
+Types of Mobile OS & Architecture
+
+--- Page 18 ---
+05-12-2023
+iOS: Interesting Facts
+➢iOS is the world's most popular mobile operating system, with over
+1 billion active devices.
+➢iOS has the largest app store of any platform, with over 2 million
+apps and games available.
+➢iOS has the strongest security platform with over 250,000 security
+features.
+➢iOS was originally called iPhone OS and was unveiled in 2007 with
+the first-generation iPhone.
+➢iOS is based on the Mac OS X operating system and uses the same
+kernel, libraries and drivers.
+➢iOS supports multiple programming languages such as Objective-
+C, Swift, C, C++ and JavaScript.
+Types of Mobile OS & Architecture
+
+--- Page 19 ---
+**iOS: Architecture**
+
+*   **Application**
+    *   Cocoa / Cocoa Touch
+        *   UIKit
+        *   GameKit
+        *   MessageUI
+        *   MapKit
+    *   Media
+        *   Core Image
+        *   Core Audio
+        *   OpenGL
+        *   OpenAL
+        *   Core Animation
+        *   AVFoundation
+        *   Core Text
+        *   Quartz
+    *   Core Services
+        *   SQLite
+        *   Core Foundation
+        *   Core Location
+        *   CFNetwork
+        *   Core Motion
+        *   Foundation
+        *   Core Data
+        *   WebKit
+    *   Core OS
+        *   Kernel API
+        *   System Configuration
+    *   Hardware
+
+**Types of Mobile OS & Architecture**
+
+--- Page 20 ---
+05-12-2023
+iOS: Architecture
+➢iOS architecture is composed of four layers:
+❖Cocoa touch layer
+❖Media layer
+❖Core services layer
+❖Core OS layer
+➢Each layer provides a set of frameworks developers can use to
+create applications for iOS devices.
+Types of Mobile OS & Architecture
+
+--- Page 21 ---
+05-12-2023
+1. COCOA Touch Layer:
+➢The cocoa touch layer is the top level of iOS architecture and
+provides the user interface elements and frameworks specific to iOS devices.
+Types of Mobile OS & Architecture
+
+--- Page 22 ---
+05-12-2023
+2. Media Layer:
+➢The media layer handles the graphics, audio, and video
+technologies used to create rich multimedia experiences on iOS devices.
+➢The media layer includes the Core Graphics framework, which
+provides 2D drawing and image manipulation.
+Types of Mobile OS & Architecture
+
+--- Page 23 ---
+05-12-2023
+3. Core Services Layer:
+➢The core services layer provides the fundamental system services
+used by most applications, such as the Foundation framework, which includes data types, collections, strings, dates, and networking.
+Types of Mobile OS & Architecture
+
+--- Page 24 ---
+05-12-2023
+4. Core OS Layer:
+➢The core OS layer contains the low-level features essential for
+running iOS, such as the kernel, the file system, the security framework, the power management, and the device drivers.
+➢The core OS layer provides access to hardware features such as
+Bluetooth, Wi-Fi, GPS, and sensors.
+Types of Mobile OS & Architecture
+
+--- Page 25 ---
+05-12-2023
+Text Books & References
+TEXT BOOKS:
+➢Internet & World Wide Web How to Program, 5th edition, by Paul Deitel Harvey
+Deitel, Abbey Deitel, Pearson Publication, 2018.
+➢App Inventor 2: Create Your Own Android Apps 2nd Edition by David Wolber,
+Hal Abelson, Ellen Spertus, Liz Looney, 2014.
+REFERENCES:
+➢CS50's Web Programming with Python and JavaScript  -
+https://cs50.harvard.edu/web/2020
+➢“Get Coding! Learn HTML, CSS & JavaScript & Build a Website, App & Game”
+by Young Rewired State, Walker Books, 2016.
+➢Version Control with Git, by Jon Loeliger, Matthew McCullough, 2nd Edition,
+2012.
+➢Ultimate web design course: https://university.webflow.com/courses/ultimate-
+web-design-course .
+Types of Mobile OS & Architecture
+
+--- Page 26 ---
+**Title:** Types of Mobile OS & Architecture
+
+**Text Content:**
+
+*   **Title:** Types of Mobile OS & Architecture
+*   **Date:** 05-12-2023
+*   **Logo:** Sri Eshwar college of Engineering
+*   **Number:** 27
+
+**Note:** The text content is presented in a clear and organized manner, with the title and date prominently displayed at the top. The logo and number are also easily identifiable.
+
+--- Page 27 ---
+**Title:** Thank You!
+
+**Text:**
+
+* **Title:** Thank You!
+* **Subtitle:** Types of Mobile OS & Architecture
+* **Date:** 05-12-2023
+* **Logo:** Sri Eshwar College of Engineering
+* **Number:** 28
+
+**Text Content:**
+
+* Thank You!
+* Types of Mobile OS & Architecture
+* 05-12-2023
+* Sri Eshwar College of Engineering
+* 28
